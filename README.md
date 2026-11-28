@@ -1,4 +1,6 @@
-## Hi there 👋
+## Portfolio Emmy Miranda
+
+Le portfolio est publié avec GitHub Pages : https://emmymiranda.github.io/emmymiranda/
 
 <!--
 **emmymiranda/emmymiranda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
